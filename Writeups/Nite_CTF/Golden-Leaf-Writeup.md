@@ -6,14 +6,14 @@
 
 ## 1. Summary
 
-A set of street-level panoramas from multiple angles, initially without attribution and with no clearly readable street signs or unblurred license-plate prefixes, was traced to a specific block on Xiangyang South Road in Fanshi County, northern Shanxi Province.
+A set of street level panoramas from multiple angles, initially without attribution and with no clearly readable street signs or unblurred license plate prefixes, was traced to a specific block on Xiangyang South Road in Fanshi County, northern Shanxi Province.
 
-Standard blue passenger-vehicle plates and Simplified Chinese signage established that the imagery was from mainland China. The surroundings-including a bridge indicating a nearby river-helped narrow the location to **39.178902, 113.271878**, approximately 900 meters north of Fanshi Railway Station.
+Standard blue passenger vehicle plates and Simplified Chinese signage established that the imagery was from mainland China. The surroundings including a bridge indicating a nearby river helped narrow the location to **39.178902, 113.271878**, approximately 900 meters north of Fanshi Railway Station.
 
 ## 2. Initial Country and Platform Identification
 
-- **License plates and signage:** Standard mainland Chinese blue passenger-vehicle plates, together with Simplified Chinese commercial signs, pointed to mainland China and ruled out Hong Kong, Macau, Taiwan, and overseas Chinese communities.
-- **Platform and capture date:** The “©Baidu” watermark identified the platform as Baidu Total View. A downward-facing image showing a silver sedan, along with 2017 and 2018 vehicle-inspection decals on its windshield, supported a capture date around 2017.
+- **License plates and signage:** Standard mainland Chinese blue passenger vehicle plates, together with Simplified Chinese commercial signs, pointed to mainland China and ruled out Hong Kong, Macau, Taiwan, and overseas Chinese communities.
+- **Platform and capture date:** The “©Baidu” watermark identified the platform as Baidu Total View. A downward facing image showing a silver sedan, along with 2017 and 2018 vehicle inspection decals on its windshield, supported a capture date around 2017.
 
 ## 3. Features Used to Narrow the Search
 
@@ -23,12 +23,12 @@ After identifying mainland China, four types of evidence helped reduce the searc
 
 The area showed features typical of a northern Chinese county seat:
 
-- Three-story concrete buildings combining commercial and residential use, with large rooftop signs mounted on metal frames.
+- Three story concrete buildings combining commercial and residential use, with large rooftop signs mounted on metal frames.
 - Split air-conditioning units attached to upper floors.
 - Broad, tiled sidewalks with square wooden tree planters, parked electric scooters, and tricycles.
-- Cobra-head streetlights displaying paired circular civic or commercial banners, including a slogan translated as “Integrity as the foundation, lasting forever.”
+- Cobra head streetlights displaying paired circular civic or commercial banners, including a slogan translated as “Integrity as the foundation, lasting forever.”
 
-Together, these details suggested a mid-sized county seat in northern or northeastern China, rather than a major Tier-1 city or a subtropical southern town.
+Together, these details suggested a mid sized county seat in northern or northeastern China, rather than a major Tier-1 city or a subtropical southern town.
 
 ### 3.2 Checking for false matches
 
@@ -40,17 +40,17 @@ Panning through neighboring panoramas revealed a cluster of businesses on both s
 
 | Side of street | Business | Identifying details |
 |---|---|---|
-| East / Side A | Xinze Hotel | Red rooftop lettering on a metal frame; three-story façade |
-| East / Side A | Bone Broth Fresh Meat Hotpot, Branch 2 | Ground-floor banner beside Xinze Hotel |
-| East / Side A | Louwailou Wedding Theme Hotel | Large, two-tier red rooftop sign |
+| East / Side A | Xinze Hotel | Red rooftop lettering on a metal frame; three story façade |
+| East / Side A | Bone Broth Fresh Meat Hotpot, Branch 2 | Ground floor banner beside Xinze Hotel |
+| East / Side A | Louwailou Wedding Theme Hotel | Large, two tier red rooftop sign |
 | East / Side A | Yue’erxuan | Chinese cuisine, rice bowls, and mixed noodles; green storefront below Louwailou |
-| West / opposite side | Junquandao Korean BBQ & Hotpot Buffet | Gold rooftop lettering and dark-framed glass frontage |
+| West / opposite side | Junquandao Korean BBQ & Hotpot Buffet | Gold rooftop lettering and dark framed glass frontage |
 | West / opposite side | Sheng Supermarket | Blue storefront banner advertising tobacco and liquor |
-| West / opposite side | Fine Sichuan Cuisine | Red ground-floor wall beside the supermarket; initially confused with a Chongqing stone-pot restaurant |
+| West / opposite side | Fine Sichuan Cuisine | Red ground floor wall beside the supermarket; initially confused with a Chongqing stone pot restaurant |
 
 ### 3.4 Resolving the rooftop sign
 
-The key breakthrough came from enlarging the gold rooftop sign across the street. Its characters identified the restaurant as **Junquandao**, rather than the similar-looking name “Junlaidao.”
+The key breakthrough came from enlarging the gold rooftop sign across the street. Its characters identified the restaurant as **Junquandao**, rather than the similar looking name “Junlaidao.”
 
 Searching local Chinese directories for Junquandao Korean BBQ & Hotpot Buffet alongside Xinze Hotel produced a unique match: **Xinze Hotel (Xiangyang Road Branch)** on Xiangyang South Road in Fanshi County, Xinzhou, Shanxi.
 
